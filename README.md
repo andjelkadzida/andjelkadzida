@@ -80,6 +80,7 @@
 
 <p>
   <a href="mailto:andjelkadzida@gmail.com"><img alt="E-mail" title="E-mail" src="https://img.icons8.com/ios-filled/48/2F81F7/gmail.png" height="36" /></a>
+  <a href="https://andjelkadzida.dev"><img alt="Portfolio" title="Portfolio" src="https://img.icons8.com/ios-filled/48/2F81F7/console.png" height="36" /></a>
   <a href="https://linkedin.com/in/andjelkadzida"><img alt="LinkedIn" title="LinkedIn" src="https://img.icons8.com/material-outlined/48/2F81F7/linkedin--v1.png" height="36" /></a>
   <a href="https://youtube.com/@andjelkadzida"><img alt="YouTube" title="YouTube" src="https://img.icons8.com/ios-filled/48/2F81F7/youtube-play.png" height="36" /></a>
   <a href="https://www.instagram.com/andjelka.dzida"><img alt="Instagram" title="Instagram" src="https://img.icons8.com/material-outlined/48/2F81F7/instagram-new--v1.png" height="36" /></a>
