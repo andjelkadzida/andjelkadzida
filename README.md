@@ -1,14 +1,14 @@
 <h2>👋 I'm Andjelka Dzida, software engineer</h2>
 
 <a href="https://github.com/andjelkadzida">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&vCenter=true&width=500&lines=Salesforce+Developer;Mobile+Developer;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&vCenter=true&width=500&lines=Salesforce+Developer;Mobile+Developer;" alt="Typing SVG" />
 </a>
 
 <ul>
   <li>💼 Salesforce Developer</li>
   <li>🚀 2027 goal: Salesforce Platform Developer I</li>
-  <li>👀 Interested in: digital forensics & cybersecurity, Arduino, Salesforce, Android & iOS development</li>
-  <li>📈 Currently learning: Java & Spring, React, Python, Flutter & Dart</li>
+  <li>👀 Interested in: Digital forensics & cybersecurity, Arduino, Salesforce, Android & iOS development</li>
+  <li>📈 Currently learning: Python, Flutter & Dart</li>
   <li>✨ Hobbies: animals, reading & writing, <a href="https://www.instagram.com/photography_by_andjelka/">amateur photography</a>, chess ♟️</li>
 </ul>
 
