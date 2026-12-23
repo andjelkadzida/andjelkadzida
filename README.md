@@ -16,6 +16,13 @@
 <h3>📱 Featured Projects</h3>
 
 <table>
+    <tr>
+    <td><b>🗣️&nbsp;fluent_tts</b></td>
+    <td>A Flutter plugin for text to speech that needs no setup. It speaks in your app's language on iOS, macOS, Android, Web, Windows and Linux.</td>
+    <td>
+      <a href="https://pub.dev/packages/fluent_tts"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
+    </td>
+  </tr>
   <tr>
     <td><b>🗺️ VApp</b></td>
     <td>Tour guide app for the city of Valjevo, available on Android and iOS.</td>
