@@ -17,6 +17,13 @@
 
 <table>
   <tr>
+    <td><b>fluent_tts</b></td>
+    <td>Tour guide app for the city of Valjevo, available on Android and iOS.</td>
+    <td>
+      <a href="https://pub.dev/packages/fluent_tts"><img alt="Pub Dev" src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
     <td><b>🗺️ VApp</b></td>
     <td>Tour guide app for the city of Valjevo, available on Android and iOS.</td>
     <td>
