@@ -16,11 +16,11 @@
 <h3>📱 Featured Projects</h3>
 
 <table>
-  <tr>
-    <td><b>fluent_tts</b></td>
-    <td>A Flutter plugin for text to speech that needs no setup. It speaks in your app's language on ios, macOS, Android, Web, Windows and Linux.</td>
+    <tr>
+    <td><b>🗣️ fluent_tts</b></td>
+    <td>A Flutter plugin for text to speech that needs no setup. It speaks in your app's language on iOS, macOS, Android, Web, Windows and Linux.</td>
     <td>
-      <a href="https://pub.dev/packages/fluent_tts"><img alt="Pub Dev" src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a>
+      <a href="https://pub.dev/packages/fluent_tts"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
